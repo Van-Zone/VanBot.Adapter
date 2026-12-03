@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": false,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowJs": true,
+    "baseUrl": ".",
+    "paths": {
+      "vanbot-core/adapter": ["../VanBot.Core/app/src/adapter/base.ts"],
+      "vanbot-core/core/*": ["../VanBot.Core/app/src/core/*"]
+    }
+  },
+  "include": ["*/client.ts", "*/converter.ts", "*/types.ts"]
+}
