@@ -1,4 +1,5 @@
 {
+  "title": "快手直播弹幕",
   "version": 1,
   "groups": [
     { "key": "basic", "label": "基础" },
